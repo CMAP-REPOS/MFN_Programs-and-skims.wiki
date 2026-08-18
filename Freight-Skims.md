@@ -1,1 +1,14 @@
 The 'Meso_Freight_Skim_Setup_c##q#_YYYY' folder contains the basic setup to run the freight skimming procedures. The file, 'Run_Freight_Skims.bat' executes the freight skimming procedures for the user specified inputs.
+
+Generally the procedures are as follows:
+1. Populate 'Meso_Freight_Skim_Setup_c##q#_YYY/Database' with input data that is constant for any skim model run. This includes
+* emmebank
+* Pipeline network batchin files
+* Rail lines batchin file
+* Modes, matrices, volume-delay functions, poe nodes, and vehicle 
+* Post processing files including data about warehouses, airports, and water ports
+
+2. Generate copies of the skim setup for each analysis year
+3. Populate year-specific skim setups with year and scenario-specific data
+4. Execute skims and post-processing procedures for each year, each scenario
+5. Internal data QA/QC

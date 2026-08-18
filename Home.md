@@ -9,7 +9,7 @@ The general workflow is as follows:
      * Rail links, nodes, and itineraries
      * Pipeline network links and nodes
      * Waterway network links and nodes
-3. Apply any manual updates to the network geodatabase
+3. Apply any manual updates to the network geodatabase as needed
 4. Generate EMME batchin files from the MFN
 5. Generate additional freight skimming inputs from the TBM
 6. Run freight skims

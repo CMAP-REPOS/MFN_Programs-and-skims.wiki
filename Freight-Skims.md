@@ -1,0 +1,1 @@
+The 'Meso_Freight_Skim_Setup_c##q#_YYYY' folder contains the basic setup to run the freight skimming procedures. The file, 'Run_Freight_Skims.bat' executes the freight skimming procedures for the user specified inputs.

@@ -13,3 +13,5 @@ Generally the procedures are as follows:
 4. Execute skims and post-processing procedures for each year, each scenario
 5. Internal data QA/QC to ensure the current set of skim results are internally consistent
 6. Comparison data QA/QC to compare freight skim results to a user specified previous set
+
+Source data that is copied into the setup during step 1 and 2 are stored in CMAP's V drive. 

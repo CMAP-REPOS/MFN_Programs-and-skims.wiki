@@ -2,13 +2,14 @@ The 'Meso_Freight_Skim_Setup_c##q#_YYYY' folder contains the basic setup to run 
 
 Generally the procedures are as follows:
 1. Populate 'Meso_Freight_Skim_Setup_c##q#_YYY/Database' with input data that is constant for any skim model run. This includes
-* emmebank
-* Pipeline network batchin files
-* Rail lines batchin file
-* Modes, matrices, volume-delay functions, poe nodes, and vehicle 
-* Post processing files including data about warehouses, airports, and water ports
+     * emmebank
+     * Pipeline network batchin files
+     * Rail lines batchin file
+     * Modes, matrices, volume-delay functions, poe nodes, and vehicle 
+     * Post processing files including data about warehouses, airports, and water ports
 
 2. Generate copies of the skim setup for each analysis year
 3. Populate year-specific skim setups with year and scenario-specific data
 4. Execute skims and post-processing procedures for each year, each scenario
-5. Internal data QA/QC
+5. Internal data QA/QC to ensure the current set of skim results are internally consistent
+6. Comparison data QA/QC to compare freight skim results to a user specified previous set

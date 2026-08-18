@@ -1,3 +1,15 @@
 Welcome to the MFN_Programs-and-skims wiki!
 
 This repository includes procedures to maintain and update CMAP's Master Freight Network and Freight Skims. 
+
+The general workflow is as follows:
+1. Generate highway portion of the MFN from recent MHN
+2. Assemble complete MFN geodatabase 
+     * Highway links and nodes
+     * Rail links, nodes, and itineraries
+     * Pipeline network links and nodes
+     * Waterway network links and nodes
+3. Apply and manual adjustments to the network geodatabase
+4. Generate EMME batchin files from the MFN
+5. Generate additional freight skimming inputs from the TBM
+6. Run freight skims

@@ -30,4 +30,13 @@ Generally the procedures are as follows:
 5. Internal data QA/QC to ensure the current set of skim results are internally consistent
 6. Comparison data QA/QC to compare freight skim results to a user specified previous set
 
+
+***
+**Data Inputs**
+Freight skim inputs are obtained from three primary sources
+1. MFN batchin files
+2. CMAP's TBM
+3. Static inputs
+
+
 Source data that is copied into the setup during step 1 and 2 are stored in CMAP's V drive. 

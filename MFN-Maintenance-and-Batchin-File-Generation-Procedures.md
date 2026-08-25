@@ -20,14 +20,14 @@ The MFN also contains several logistics nodes which represent key terminal locat
 
 ***
 
-**Several procedures exist to maintain and update various features of the MFN.** These procedures are intended to be ran as needed and do not need to follow a specific order. These procedures are all located in the 'Network_tools' folder. If a set of procedures does not exist for the edit you are trying to make, the edit must be performed manually in ArcPro. In this instance, it is recommended that step 1 below, 'Build_full_MFN.py' is completed first. Then all manual edits can be completed on the fully assembled geodatabase. 
+**Several procedures exist to maintain and update various features of the MFN.** These procedures are intended to be ran as needed and do not need to follow a specific order. These procedures are all located in the _'Network_tools'_ folder. If a set of procedures does not exist for the edit you are trying to make, the edit must be performed manually in ArcPro. In this instance, it is recommended that step 1 below, 'Build_full_MFN.py' is completed first. Then all manual edits can be completed on the fully assembled geodatabase. 
 * <u>process_futureLinks.R</u> - develops the freight highway network node and link layers based on a user specified conformity MHN for all future years
 * <u>update_logisticNodes.R</u> - changes the location of logistics nodes in all the necessary layers based on user specified coordinates
 * <u>update_POE.R</u> - changes the ID of POE nodes; this script was used when the zone system was updated from zone09 to zone17
 
 ***
 
-**Several procedures are then ran as tools in the MFN_tools.atbx ArcPro Toolbox to produce the batchin files used for the freight skimming procedures.** These procedures can be found within 'Network_tools/src'
+**Several procedures are then ran as tools in the MFN_tools.atbx ArcPro Toolbox to produce the batchin files used for the freight skimming procedures.** These procedures can be found within _'Network_tools/src'_
 1. <u>Build_full_MFN.py</u> - combines the highway portion of the MFN (generated every conformity cycle) with the rail, waterway, and pipeline networks (stored on the V drive) into one complete geodatabase
 
 **NOTE:** if any updates are to be made to the MFN that were not able to be completed with a pre-built script, those edits must be performed now to insure they are included in the batchin files.

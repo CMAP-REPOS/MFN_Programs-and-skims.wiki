@@ -43,7 +43,7 @@ A final script, 'Network_tools/qc_batchinFiles.R' compares one set of the batchi
 Final batchin files produced from these procedures, for each scenario, for each year:
 * Base_ntwk.txt: highway, railway, and waterway nodes and links
 * Cos_ntwk.txt: crude oil network nodes and links
-* Nec_19_ntwk.txt: natural gas network nodes and links
+* Nec_19_ntwk.txt: coal NEC network nodes and links
 * P1718_ntwk.txt: petroleum network nodes and links
 * Lines.in: rail itineraries
 * DomesticNetwork.csv: domestic highway network distance

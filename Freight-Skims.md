@@ -1,3 +1,19 @@
+_Freight Skims_
+
+The Freight Skims currently support two different model run scenarios:
+* 100: logistics node 140 not active any years 
+* 200: logistics node 140 active all years
+
+The Freight Skims are executed with different scenarios in EMME, where # reflects the model run scenario (100, 200):
+* #00: Base Freight Network
+* #01: Skim Network for Trucks
+* #02: Skim Network for Inland Waterways
+* #10: Crude Oil Pipeline Network
+* #11: Petroleum Pipeline Network
+* #12: Coal NEC Pipeline Network
+
+
+***
 The 'Meso_Freight_Skim_Setup_c##q#_YYYY' folder contains the basic setup to run the freight skimming procedures. The file, 'Run_Freight_Skims.bat' executes the freight skimming procedures for the user specified inputs.
 
 Generally the procedures are as follows:

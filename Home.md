@@ -15,6 +15,8 @@ The MFN is composed of different node and link networks. For the highway and rai
 * Coal NEC
 * Petroleum 
 
+All the network information is static across time except for the CMAP highway network. The CMAP highway network is updated biannually as a subset of CMAP's Master Highway Network (MHN). Because of this, future year freight skims predominantly reflect variation in the CMAP region highway network.
+ 
 The Freight Skims currently support two different model run scenarios:
 * 100: logistics node 140 not active any years 
 * 200: logistics node 140 active all years

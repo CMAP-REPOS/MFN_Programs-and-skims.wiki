@@ -7,8 +7,6 @@ This repository includes procedures to maintain and update CMAP's Master Freight
 
 CMAP's Master Freight Network (MFN) is primarily used to develop Freight Skim inputs that are used in CMAP's Freight Forecasting Model. 
 
-_Master Freight Network (MFN)_
-
 The MFN is composed of different node and link networks. For the highway and rail portion of the network, additional network detail is provided for the CMAP region.
 * Highway
 * Rail
@@ -17,23 +15,9 @@ The MFN is composed of different node and link networks. For the highway and rai
 * Coal NEC
 * Petroleum 
 
-The MFN also contains several logistics nodes which represent key terminal locations in the region. There are two notable Logistics nodes in the MFN
-* 140: Crete Rail Terminal, this rail terminal is only active in certain model run scenarios (see below)
-* 143: South Suburban Airport, this airport is only active 2035 and after
-
-_Freight Skims_
-
 The Freight Skims currently support two different model run scenarios:
 * 100: logistics node 140 not active any years 
 * 200: logistics node 140 active all years
-
-The Freight Skims are executed with different scenarios in EMME, where # reflects the model run scenario (100, 200):
-* #00: Base Freight Network
-* #01: Skim Network for Trucks
-* #02: Skim Network for Inland Waterways
-* #10: Crude Oil Pipeline Network
-* #11: Petroleum Pipeline Network
-* #12: Coal NEC Pipeline Network
 
 
 ***

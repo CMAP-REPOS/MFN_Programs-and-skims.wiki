@@ -1,5 +1,23 @@
 **This page describes the procedures to maintain and update CMAP's freight network (MFN). For detailed methodology documentation, see the docstring at the beginning of each individual script. All procedures to maintain the MFN can be found within the 'Network_tools' folder in this repository.**
 
+**Conceptual Background**
+
+CMAP's Master Freight Network (MFN) is primarily used to develop Freight Skim inputs that are used in CMAP's Freight Forecasting Model. 
+
+_Master Freight Network (MFN)_
+
+The MFN is composed of different node and link networks. For the highway and rail portion of the network, additional network detail is provided for the CMAP region.
+* Highway
+* Rail
+* Inland Waterway 
+* Crude Oil 
+* Coal NEC
+* Petroleum 
+
+The MFN also contains several logistics nodes which represent key terminal locations in the region. There are two notable Logistics nodes in the MFN
+* 140: Crete Rail Terminal, this rail terminal is only active in certain model run scenarios (see below)
+* 143: South Suburban Airport, this airport is only active 2035 and after
+
 ***
 
 **Several procedures exist to maintain and update various features of the MFN.** These procedures are intended to be ran as needed and do not need to follow a specific order. These procedures are all located in the 'Network_tools' folder. If a set of procedures does not exist for the edit you are trying to make, the edit must be performed manually in ArcPro. In this instance, it is recommended that step 1 below, 'Build_full_MFN.py' is completed first. Then all manual edits can be completed on the fully assembled geodatabase. 

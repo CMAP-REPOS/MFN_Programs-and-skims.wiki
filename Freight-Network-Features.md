@@ -24,9 +24,9 @@ _Note: in this context, 'national' refers to states within the contiguous USA_
 * > 724-850: CMAP region rail nodes
 * > 1201-1278: Inland Waterway nodes
 * > 1402-1786: National region highway Nodes
-* > 3634-3648: Highway POE nodes
 * > 2005: Canada region highway node
 * > 2008-2009: Alaska region highway nodes
+* > 3634-3648: Highway POE nodes
 * > 5001-25000: CMAP region highway nodes
 * > 50000-59999: Crude oil network nodes
 * > 60000-69999: Petroleum network nodes

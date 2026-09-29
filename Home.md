@@ -7,7 +7,7 @@ This repository includes procedures to maintain and update CMAP's Master Freight
 
 CMAP's Master Freight Network (MFN) is primarily used to develop Freight Skim inputs that are used in CMAP's Freight Forecasting Model. 
 
-The MFN is composed of different node and link networks. For the highway and rail portion of the network, additional network detail is provided for the CMAP region.
+The MFN is composed of different national node and link networks. For the highway and rail portion of the network, additional network detail is provided for the CMAP region.
 * Highway
 * Rail
 * Inland Waterway 

@@ -7,6 +7,39 @@ The MFN is composed of different national node and link networks. For the highwa
 * Coal NEC
 * Petroleum
 
+
+***
+**Node Numbering Convention**
+
+__Note: in this context, 'national' refers to states within the contiguous USA. __
+
+
+* > 1-132: CMAP region centroids
+* > 133-150: CMAP region logistics nodes
+* > 151-273: National region centroids
+* > 310:     Canada centroid
+* > 399:     Mexico centroid
+* > 600-693: National region rail nodes
+* > 694-723: Rail POE nodes
+* > 724-850: CMAP region rail nodes
+* > 1201-1278: Inland Waterway nodes
+* > 1402-1786: National region highway Nodes
+* > 3634-3648: Highway POE nodes
+* > 2005: Canada region highway node
+* > 2008-2009: Alaska region highway nodes
+* > 5001-25000: CMAP region highway nodes
+* > 50000-59999: Crude oil network nodes
+* > 60000-69999: Petroleum network nodes
+* > 70000-79999: Coal NEC network nodes
+
+***
+**Point-of-entry Nodes**
+The Master Freight Network contains highway and rail links and nodes for both the CMAP region and nationally. There are several 'point-of-entry' (POE) nodes that represent the crossover from the national portion of the network to the CMAP portion of the network. 
+
+Rail POE Nodes: 
+
+***
+
 **Logistic Nodes**
 The CMAP region contains special nodes called logistics nodes that represent key locations of mode-specific activity. Current logistics nodes are as follows (as of September 2026).
 

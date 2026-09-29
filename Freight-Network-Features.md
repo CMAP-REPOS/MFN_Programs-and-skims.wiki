@@ -11,7 +11,7 @@ The MFN is composed of different national node and link networks. For the highwa
 ***
 **Node Numbering Convention**
 
-__Note: in this context, 'national' refers to states within the contiguous USA. __
+_Note: in this context, 'national' refers to states within the contiguous USA_
 
 
 * > 1-132: CMAP region centroids

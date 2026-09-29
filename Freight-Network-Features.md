@@ -18,6 +18,4 @@ _Truck Terminals_
 * Node 138 - O'Hare
 * Node 139 - Cook Central/Southwest
 
- Map
-
-Description automatically generated
+<img width="520" height="481" alt="Map Description automatically generated" src="https://github.com/user-attachments/assets/ebe9d831-e82b-4ffb-a668-d6c907586ebc" />

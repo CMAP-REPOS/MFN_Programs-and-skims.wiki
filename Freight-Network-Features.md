@@ -1,11 +1,28 @@
-The MFN is composed of different national node and link networks. For the highway and rail portion of the network, additional network detail is provided for the CMAP region.
+The MFN is composed of different national node and link networks. For the highway and rail portion of the network, additional network detail is provided for the CMAP region. For the highway portion of the network, the features are year specific. All other network features are static across network years. 
 
+
+***
+**Network Features**
 * Highway
+   * CMAP region highway links and nodes (year specific)
+   * National region highway links and nodes 
 * Rail
+   * CMAP region rail nodes and links
+   * CMAP region rail routes and itineraries 
+   * National region rail nodes and links
+   * National region rail routes and itineraries 
 * Inland Waterway
+   * Whole region nodes and links
 * Crude Oil
+   * Whole region nodes and links
 * Coal NEC
+   * Whole region nodes and links
 * Petroleum
+   * Whole region nodes and links
+
+Zone System: the freight network leverages CMAP's mesozone system. In this system, most states outside of Illinois are represented by 10 or less centroids, and the CMAP region within Illinois includes more granularity in the zone system. 
+<img width="1170" height="772" alt="image (6)" src="https://github.com/user-attachments/assets/ec95d773-3bd3-410d-bb77-f48d321fc96d" />
+<img width="951" height="751" alt="image" src="https://github.com/user-attachments/assets/655fc56f-7cd9-4196-ad1c-dd07de83486b" />
 
 
 ***

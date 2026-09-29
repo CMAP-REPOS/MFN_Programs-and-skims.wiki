@@ -37,7 +37,7 @@ The Master Freight Network contains highway and rail links and nodes for both th
 ***
 
 **Logistic Nodes**
-The CMAP region contains special nodes called logistics nodes that represent key locations of mode-specific activity. Current logistics nodes are as follows (as of September 2026).
+The CMAP region contains special nodes called logistics nodes that represent key locations of mode-specific activity. Current logistics nodes are as follows:
 
 _Truck Terminals_
 > * Node 133 - Lake County

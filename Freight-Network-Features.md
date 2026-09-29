@@ -32,11 +32,8 @@ _Note: in this context, 'national' refers to states within the contiguous USA_
 * > 60000-69999: Petroleum network nodes
 * > 70000-79999: Coal NEC network nodes
 
-***
 **Point-of-entry Nodes**
 The Master Freight Network contains highway and rail links and nodes for both the CMAP region and nationally. There are several 'point-of-entry' (POE) nodes that represent the crossover from the national portion of the network to the CMAP portion of the network. 
-
-Rail POE Nodes: 
 
 ***
 

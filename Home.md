@@ -27,15 +27,15 @@ The Freight Skims currently support two different model run scenarios:
 The general workflow is as follows:
 
 **MFN Maintenance and Batchin File Generation**
-1. Generate highway portion of the MFN from recent MHN
+1. Generate CMAP freight region highway link and nodes as a subset of a recent Master Highway Network geodatabase 
 2. Assemble complete MFN geodatabase 
      * Highway links and nodes
-     * Rail links, nodes, and itineraries
+     * Rail links, nodes, routes, and itineraries
      * Pipeline network links and nodes
      * Waterway network links and nodes
      * Mesozone polygons and centroids
 3. Apply any manual updates to the network geodatabase as needed
-4. Generate EMME batchin files from the MFN
-5. Generate additional freight skimming inputs from the TBM
+4. Generate EMME batchin files from the MFN geodatabase
+5. Generate additional freight skimming inputs from the TBM 
 6. Run freight skims
 

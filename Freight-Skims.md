@@ -34,9 +34,6 @@ Generally the procedures are as follows:
 ***
 **Data Inputs**
 Freight skim inputs are obtained from three primary sources
-1. MFN batchin files
-2. CMAP's TBM
-3. Static inputs
-
-
-Source data that is copied into the setup during step 1 and 2 are stored in CMAP's V drive. 
+1. MFN batchin files - obtained from the MFN geodatabase and batchin network tools
+2. CMAP's TBM - obtained from running a script on a recent TBM copy
+3. Static inputs - stored in CMAP's V drive and gets auto copied into the setup

@@ -39,3 +39,24 @@ The general workflow is as follows:
 5. Generate additional freight skimming inputs from the TBM 
 6. Run freight skims
 
+
+***
+
+**Freight Skim Output - used as inputs to CMAP's freight forecasting model**
+**General Files:** 
+* data_mesozone_gcd.csv
+* data_mesozone_centroids.csv
+* cmap_data_zone_centroids.csv
+* cmap_data_truck_EE_poe.csv
+
+**Year-specific files:**
+* data_mesozone_skims.csv
+* cmap_data_zone_skim.csv
+* cmap_data_zone_employment.csv
+
+Year- and scenario-specific files:
+* cmap_data_truck_IE_poe.csv
+* data_modepath_airports.csv
+* data_modepath_ports.csv
+* data_modepath_miles.csv
+* data_modepath_skims.csv

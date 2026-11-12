@@ -57,5 +57,5 @@ The general workflow is as follows:
 * _data_modepath_airports.csv_: Flag airport used to travel between mesozone OD pairs 
 * _data_modepath_ports.csv_: Flag port used for bulk (B) and nonbulk (NB) good between mesozone OD pairs
 * _data_modepath_miles.csv_: skimmed total network miles, domestic long-haul miles, domestic drayage miles, and international shipping miles for OD pairs by modepath. This file also contains flags for Truck and Rail point-of-entry passthrough of the CMAP region. 
-* data_modepath_skims.csv
+* _data_modepath_skims.csv_: OD skim time and costs by modepath
 * _data_mesozone_skims.csv_: Mesozone OD skimmed travel time

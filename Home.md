@@ -43,6 +43,7 @@ The general workflow is as follows:
 ***
 
 **Freight Skim Output - used as inputs to CMAP's freight forecasting model**
+
 **General Files:** 
 * data_mesozone_gcd.csv
 * data_mesozone_centroids.csv
@@ -54,7 +55,7 @@ The general workflow is as follows:
 * cmap_data_zone_skim.csv
 * cmap_data_zone_employment.csv
 
-Year- and scenario-specific files:
+**Year- and scenario-specific files:**
 * cmap_data_truck_IE_poe.csv
 * data_modepath_airports.csv
 * data_modepath_ports.csv

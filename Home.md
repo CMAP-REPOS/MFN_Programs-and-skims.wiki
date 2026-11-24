@@ -44,13 +44,13 @@ The general workflow is as follows:
 
 **Freight Skim Output - used as inputs to CMAP's freight forecasting model**
 
-**General Files:** 
-* _cmap_data_truck_EE_poe.csv_: Flag entrance and exit CMAP point-of-entry nodes for every mesozone OD pair external to the CMAP region
+**Geography Files:** 
 * _cmap_data_zone_centroids.csv_: CMAP zone centroid coordinates
 * _data_mesozone_centroids.csv_: Mesozone centroid coordinates
 * _data_mesozone_gcd.csv_: Coordinates and great-circle distance of mesozone OD pairs 
 
 **Year- and scenario-specific files:**
+* _cmap_data_truck_EE_poe.csv_: Flag entrance and exit CMAP point-of-entry nodes for every mesozone OD pair external to the CMAP region
 * _cmap_data_truck_IE_poe.csv_: Flag entrance or exit CMAP point-of-entry node for all OD pairs between an external mesozone and a CMAP mesozone
 * _cmap_data_zone_employment.csv_: CMAP zonal employment
 * _cmap_data_zone_skim.csv_: CMAP zonal OD peak and off-peak skimmed travel time and distance (miles)
